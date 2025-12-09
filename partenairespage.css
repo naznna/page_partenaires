@@ -1,0 +1,849 @@
+/*header debut*/
+
+/* Réinitialisation des marges du body */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header avec image toujours lisible */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0d0040;
+    padding: 1rem 2rem;
+    position: relative;
+    min-height: 80px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+header img{
+    height: 80%;
+    max-height: 100px;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Menu burger - caché par défaut sur grand écran */
+.burger {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1000;
+    margin-left: auto;
+}
+
+.burger span {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+    display: block;
+}
+
+.bheader{
+    transform: scale(0.70);
+    font-size: 200%;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#menu{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+#bs{
+    background-color: #FF0101;
+    color: white;
+    border-radius: 50px;
+    height: 5rem;
+    width: 15rem;
+    font-size: 2rem;
+    cursor: pointer;
+    border:none;
+    margin-right: 1rem;
+}  
+
+
+
+
+
+
+
+/* Le titre */
+.titre {
+  text-align: center; /* met au milieu */
+  height: 100px; /* hauteur de 100 */
+  font-size: 70px; /* texte gros */
+  font-weight: bold; /* texte en gras */
+}
+/* La page entière */
+body {
+  background-color: #ebebeb; /* fond gris clair */
+}
+.logo{
+  max-width: 150px;
+  height: auto;
+}
+/* Sous-titre h4 */
+h4 {
+  text-align: center; /* met au milieu */
+  color: grey; /* couleur grise */
+  margin-top: -75px; /* monte vers le haut */
+}
+/* Section partenaires */
+.part {
+  position: relative; /* peut bouger */
+  margin-top: 200px; /* espace en haut */
+  font-size: 40px; /* texte moyen */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+}
+/* Mot coloré */
+span {
+  color: #ff0101; /* rouge */
+}
+/* Barre blanche */
+.barre {
+  background-color: #ffffff; /* fond blanc */
+  width: 100%; /* prend toute la largeur */
+  height: 75px; /* hauteur de 75 */
+  position: absolute; /* flotte sur la page */
+}
+/* Titre h6 avec ligne */
+h6 {
+  align-items: center; /* centre verticalement */
+  height: 100%; /* prend toute la hauteur */
+  font-size: 10px; /* petit texte (écrasé plus bas) */
+  display: flex; /* met en ligne */
+  align-items: center; /* centre verticalement */
+  gap: 30px; /* espace entre les trucs */
+  margin-top: 100px; /* espace en haut */
+  margin-left: 25px; /* espace à gauche */
+  margin-right: 25px; /* espace à droite */
+  font-size: 40px; /* texte moyen (écrase au-dessus) */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+}
+/* Ligne rouge */
+.ligne {
+  flex: 1; /* prend tout l'espace restant */
+  height: 5px; /* épaisseur de 5 */
+  background-color: #ff0101; /* rouge */
+}
+/* Image French Tech Bordeaux */
+.imgftbdx {
+  display: flex; /* mode flex */
+  margin: auto; /* centre l'image */
+  margin-top: -50px; /* monte vers le haut */
+  height: 600px; /* hauteur de 600 */
+  width: 1100px; /* largeur de 1100 */
+  border-radius: 20px; /* coins arrondis */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur image */
+.imgftbdx:hover {
+  transform: scale(1.1); /* grandit un peu */
+}
+/* Image Toulouse */
+.imgtls {
+  margin-left: 120px; /* espace à gauche */
+  height: 250px; /* hauteur de 250 */
+  width: 450px; /* largeur de 450 */
+  border-radius: 20px; /* coins arrondis */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur image */
+.imgtls:hover {
+  transform: scale(1.1); /* grandit un peu */
+}
+
+/* Télécharge la police Open Sans */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+/* Texte descriptif gris */
+.h7 {
+  text-align: center; /* met au milieu */
+  color: grey; /* couleur grise */
+  margin-top: 35px; /* espace en haut */
+  font-family: "Open Sans", sans-serif; /* police Open Sans */
+}
+/* Bouton rendez-vous */
+.rdv {
+  /*c'est un bouton et cela et tout le css apliqué au bouton*/
+  display: block; /* affiche en bloc */
+  margin: auto; /* centre le bouton */
+  background-color: #ff0101; /*Donne un fond rouge au bouton */
+  color: #ebebeb; /* Met le texte en blanc */
+  font-size: 12px; /* font-size: 16px; → Taille du texte (16 pixels) */
+  font-weight: bold; /* font-weight: bold; → Met le texte en gras */
+  padding: 9px 10px; /* padding: 15px 40px; → Ajoute de l'espace AUTOUR du texte (15px en haut/bas, 40px à gauche/droite) */
+  border: none; /* border: none; → Enlève la bordure par défaut du bouton */
+  border-radius: 30px; /* border-radius: 50px; → Arrondit les coins du bouton (50px = très arrondi comme une pilule) */
+  cursor: pointer; /* cursor: pointer; → Change le curseur en petite main quand on survole le bouton */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur bouton */
+.rdv:hover {
+  transform: scale(0.5); /* rétrécit */
+}
+/* Quand souris sur bouton (écrase au-dessus) */
+.rdv:hover {
+  /* background-color: #d10000; → Change le rouge en rouge plus foncé au survol */
+  background-color: #9d1111; /* rouge plus foncé */
+}
+/* Image partenaire 1 */
+.imgpart {
+  display: block; /* affiche en bloc */
+  margin: auto; /* centre l'image */
+  margin-top: 15px; /* espace en haut */
+  height: 600px; /* hauteur de 600 */
+  width: 1100px; /* largeur de 1100 */
+  clip-path: inset(
+    20px 0 0 0 round 20px
+  ); /*inset(haut droite bas gauche) coupe l'image en haut */
+  border-radius: 20px; /* ne marche plus a cause du rognage , donc j'ai tulise round dans le rogange pour que rogne et arrondseie les bords en meme temps /**/ /* coins arrondis */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur image */
+.imgpart:hover {
+  transform: scale(1.1); /* grandit un peu */
+}
+
+/* Titre h8 avec ligne */
+.h8 {
+  align-items: center; /* centre verticalement */
+  height: 100%; /* prend toute la hauteur */
+  font-size: 10px; /* petit texte (écrasé plus bas) */
+  display: flex; /* met en ligne */
+  align-items: center; /* centre verticalement */
+  gap: 30px; /* espace entre les trucs */
+  margin-top: 100px; /* espace en haut */
+  margin-left: 25px; /* espace à gauche */
+  margin-right: 25px; /* espace à droite */
+  font-size: 40px; /* texte moyen (écrase au-dessus) */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+}
+/* Ligne rouge 2 */
+.ligne2 {
+  flex: 1; /* prend tout l'espace restant */
+  height: 5px; /* épaisseur de 5 */
+  background-color: #ff0101; /* rouge */
+}
+/* Image partenaire 2 */
+.imgpart2 {
+  display: block; /* affiche en bloc */
+  margin: auto; /* centre l'image */
+  margin-top: 15px; /* espace en haut */
+  height: 600px; /* hauteur de 600 */
+  width: 1100px; /* largeur de 1100 */
+  clip-path: inset(
+    20px 0 0 0 round 20px
+  ); /*inset(haut droite bas gauche) coupe l'image en haut */
+  border-radius: 20px; /* ne marche plus a cause du rognage , donc j'ai tulise round dans le rogange pour que rogne et arrondseie les bords en meme temps /**/ /* coins arrondis */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur image */
+.imgpart2:hover {
+  transform: scale(1.1); /* grandit un peu */
+}
+/* Titre h9 avec ligne */
+.h9 {
+  align-items: center; /* centre verticalement */
+  height: 100%; /* prend toute la hauteur */
+  font-size: 10px; /* petit texte (écrasé plus bas) */
+  display: flex; /* met en ligne */
+  align-items: center; /* centre verticalement */
+  gap: 30px; /* espace entre les trucs */
+  margin-top: 100px; /* espace en haut */
+  margin-left: 25px; /* espace à gauche */
+  margin-right: 25px; /* espace à droite */
+  font-size: 40px; /* texte moyen (écrase au-dessus) */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+}
+/* Ligne rouge 3 */
+.ligne3 {
+  flex: 1; /* prend tout l'espace restant */
+  height: 5px; /* épaisseur de 5 */
+  background-color: #ff0101; /* rouge */
+}
+/* Image partenaire 3 */
+.imgpart3 {
+  display: block; /* affiche en bloc */
+  margin: auto; /* centre l'image */
+  margin-top: 15px; /* espace en haut */
+  height: 600px; /* hauteur de 600 */
+  width: 1100px; /* largeur de 1100 */
+  clip-path: inset(
+    20px 0 0 0 round 20px
+  ); /*inset(haut droite bas gauche) coupe l'image en haut */
+  border-radius: 20px; /* ne marche plus a cause du rognage , donc j'ai tulise round dans le rogange pour que rogne et arrondseie les bords en meme temps /**/ /* coins arrondis */
+  position: relative; /* peut bouger */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur image */
+.imgpart3:hover {
+  transform: scale(1.1); /* grandit un peu */
+}
+
+/* Bandeau rouge */
+.bandeau_rouge {
+  margin-top: 50px; /* je laisse un peut de marge sinon le bandeau et collé à l'image du haut */ /* espace en haut */
+  background-color: #a00209; /* couleur du truc*/ /* rouge foncé */
+  /*width: 100%; /* dit au navigateur que ca prend 100% de largeure donc toute la largeur en gros */ /* prend toute la largeur */
+  height: 300px; /* hauteur en pixels*/ /* hauteur de 300 */
+
+  margin-left: calc(
+    -50vw + 50%
+  ); /*→ Annule le décalage causé par les marges du body */ /* dépasse à gauche */
+  width: 100vw; /* largeur de l'écran */
+}
+/* Télécharge la police Open Sans */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+/* impotation d'une police simplement , la open de canva*/
+/* Texte "Devenir partenaire" */
+.dvnpart {
+  font-size: 30px; /* texte moyen */
+  padding-top: 35px; /* pour fair baisser le texte car margin top fair descendre le bandeau jsp c'est pas compris */ /* espace en haut interne */
+  color: rgb(255, 255, 255); /*couleur du texte dans la ballise p*/ /* blanc */
+  font-weight: bold; /*pour le mettre en gras*/ /* gras */
+
+  text-align: center; /*pour mettre le texte automatiquement au millieu, s'adapte aux navigateurs il me semble*/ /* met au milieu */
+}
+/* Texte commentaire */
+.commentaire {
+  text-align: center; /* met au milieu */
+  color: white; /* blanc */
+}
+/* Tous les éléments */
+* {
+  /* tout les éléments de la page */
+  font-family: "Open Sans", sans-serif; /* police Open Sans partout */
+}
+/* Bouton "Nous contacter" */
+.btnnc {
+  display: block; /* affiche en bloc */
+  margin: auto; /* centre le bouton */
+  color: #a00209; /* rouge foncé */
+  background-color: white; /* fond blanc */
+  border: none; /* pas de bordure */
+  cursor: pointer; /* curseur main */
+  border-radius: 15px; /* coins arrondis */
+  font-weight: bold; /* gras */
+  padding: 9px 40px; /* espace autour du texte */
+  margin-top: 70px; /* espace en haut */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+  position: relative; /* peut bouger */
+  transition: 0.3s; /* animation douce */
+}
+/* Quand souris sur bouton */
+.btnnc:hover {
+  background-color: rgb(188, 188, 188); /* fond gris */
+  transform: scale(1.2); /* grandit un peu */
+}
+
+/* Bouton dans header */
+.bheader {
+  transform: scale(0.7); /* rétrécit */
+  font-size: 200%; /* texte gros */
+  background: none; /* pas de fond */
+  border: none; /* pas de bordure */
+  color: white; /* blanc */
+}
+/* Bouton connexion */
+#connexion {
+  color: white; /* blanc */
+  display: grid; /* grille */
+  grid-template-rows: 1fr 1fr; /* 2 lignes égales */
+  background: none; /* pas de fond */
+  border: none; /* pas de bordure */
+  position: relative; /* peut bouger */
+}
+/* Div dans connexion */
+#connexion div {
+  display: flex; /* met en ligne */
+  align-items: center; /* centre verticalement */
+  align-content: space-between; /* espace entre */
+}
+/* Bouton s'inscrire */
+#bs {
+  background-color: #ff0101; /* fond rouge */
+  color: white; /* blanc */
+  border-radius: 50px; /* très arrondi */
+  transform: scale(0.7); /* rétrécit */
+  font-size: 200%; /* texte gros */
+}
+/* Texte dans connexion */
+#connexion div p {
+  margin-left: 25%; /* espace à gauche */
+}
+/* Bouton se connecter */
+#bsc {
+  text-decoration-line: underline; /* souligné */
+  text-decoration-color: #ff0101; /* trait rouge */
+  background: none; /* pas de fond */
+  border: none; /* pas de bordure */
+  color: #ff0101; /* rouge */
+  transform: scale(0.5); /* rétrécit */
+  font-size: 200%; /* texte gros */
+}
+/* Pied de page */
+footer {
+  position: relative; /* peut bouger */
+  display: grid; /* grille */
+  grid-template-columns: 1fr 1fr 1fr; /* 3 colonnes égales */
+  background-color: rgba(0, 0, 0, 0.781); /* fond noir transparent */
+  color: white; /* blanc */
+  height: 18em; /* hauteur de 18 */
+  margin: 0; /* pas de marge */
+  margin-left: calc(-50vw + 50%); /* dépasse à gauche */
+  width: 100vw; /* largeur de l'écran */
+}
+#mention-legal {
+  background-color: #c7;)
+}
+/* Texte nom dans footer */
+#text-nom {
+  margin-left: 50px; /* espace à gauche */
+}
+/* Boutons de page dans footer */
+#bouton-page {
+  display: grid; /* grille */
+  grid-template-columns: 1fr; /* 1 colonne */
+  grid-template-rows: 1fr 1fr 1fr; /* 3 lignes égales */
+  margin-left: 50px; /* espace à gauche */
+}
+/* Boutons dans bouton-page */
+#bouton-page button {
+  color: white; /* blanc */
+  background-color: rgba(0, 0, 0, 0); /* transparent */
+  border: none; /* pas de bordure */
+  background-size: 10px; /* taille du fond */
+}
+/* Contact dans footer */
+#contact {
+  display: grid; /* grille */
+  grid-template-columns: 1fr; /* 1 colonne */
+  grid-template-rows: 1fr 1fr 1fr; /* 3 lignes égales */
+  text-align: right; /* texte à droite */
+  margin-right: 50px; /* espace à droite */
+}
+/* Réseaux sociaux dans footer */
+#reseaux-sociaux {
+  grid-column: 1/-1; /* prend toutes les colonnes */
+  display: inline-block; /* affiche en ligne */
+  transform: scale(0.13); /* rétrécit beaucoup */
+  transform-origin: left; /* rétrécit depuis la gauche */
+  display: flex; /* met en ligne */
+  position: relative; /* peut bouger */
+  bottom: 13em; /* monte vers le haut */
+  margin-left: 50px; /* espace à gauche */
+}
+/* Mentions légales dans footer */
+#mention-legal {
+  color: white; /* blanc */
+  grid-column: 1/-1; /* prend toutes les colonnes */
+  position: relative; /* peut bouger */
+  bottom: -2em; /* descend vers le bas */
+}
+/* Texte dans mentions légales */
+#mention-legal p {
+  color: white; /* blanc */
+  float: left; /* flotte à gauche */
+  margin-left: 50px; /* espace à gauche */
+}
+/* Div dans mentions légales */
+#mention-legal div {
+  color: white; /* blanc */
+  float: right; /* flotte à droite */
+  margin-right: 50px; /* espace à droite */
+  bottom: -2em; /* descend vers le bas */
+}
+
+/* Pour tablettes et téléphones (écran plus petit que 1024px) */
+@media screen and (max-width: 1024px) {
+
+  /* Afficher le bouton burger sur mobile */
+  .burger {
+    display: flex !important;
+  }
+
+  /* Menu navigation en mode mobile */
+  #menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: #0d0040;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    transition: right 0.3s ease;
+    z-index: 999;
+    padding: 2rem;
+  }
+
+  /* Menu ouvert */
+  #menu.active {
+    right: 0;
+  }
+
+  /* Boutons du menu en mode mobile */
+  .bheader {
+    transform: scale(1);
+    font-size: 1.2rem;
+    width: 100%;
+    padding: 0.8rem;
+    text-align: center;
+  }
+
+  /* Bouton "se connecter" en mode mobile */
+  #bs {
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+    width: 100%;
+    height: auto;
+  }
+
+  header {
+    padding: 1rem;
+    min-height: 70px;
+  }
+
+  .logo {
+    max-height: 50px;
+    max-width: 120px;
+  }
+
+  /* Le titre version mobile */
+  .titre {
+    text-align: center;
+    padding: 1rem;
+    height: auto;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    font-weight: bold;
+    line-height: 1.2;
+  }
+  /* Span dans titre mobile */
+  .titre span {
+    margin-left: auto; /* Décale le mot PARTENAIRES vers la gauche */ /* pousse à gauche */
+  }
+  /* Page entière mobile */
+  body {
+    background-color: #ebebeb; /* fond gris clair */
+  }
+  /* Sous-titre h4 mobile */
+  h4 {
+    font-size: clamp(0.9rem, 3.5vw, 1.2rem);
+    padding: 0 1rem;
+    color: grey;
+    margin-top: 1rem;
+    line-height: 1.5;
+  }
+  /* Section partenaires mobile */
+  .part {
+    position: relative; /* peut bouger */
+    margin-top: 200px; /* espace en haut */
+    font-size: 40px; /* texte moyen */
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+  }
+  /* Mot coloré mobile */
+  span {
+    color: #ff0101; /* rouge */
+  }
+  /* Barre blanche mobile */
+  .barre {
+    background-color: #ffffff; /* fond blanc */
+    width: 100%; /* prend toute la largeur */
+    height: 75px; /* hauteur de 75 */
+    position: absolute; /* flotte sur la page */
+  }
+  /* Titre h6 mobile */
+  h6 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 3rem 1rem 2rem 1rem;
+    font-size: clamp(1.2rem, 5vw, 1.8rem);
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+  /* Ligne rouge mobile */
+  .ligne {
+    flex: 1;
+    height: 3px;
+    background-color: #ff0101;
+  }
+  /* Image FT Bordeaux mobile */
+  .imgftbdx {
+    display: block;
+    margin: 2rem auto;
+    max-height: 250px;
+    width: calc(100% - 2rem);
+    height: auto;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+  /* Quand souris sur image mobile */
+  .imgftbdx:hover {
+    transform: scale(1.1); /* grandit un peu */
+  }
+  /* Image Toulouse mobile */
+  .imgtls {
+    display: flex; /* mode flex */
+    margin-left: 120px; /* espace à gauche */
+    height: 30px; /* hauteur très petite */
+    width: 100%; /* prend toute la largeur */
+    border-radius: 20px; /* coins arrondis */
+    transition: 0.3s; /* animation douce */
+  }
+  /* Quand souris sur image mobile */
+  .imgtls:hover {
+    transform: scale(1.1); /* grandit un peu */
+  }
+  /* Télécharge la police mobile */
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+  /* Texte descriptif mobile */
+  .h7 {
+    text-align: center;
+    color: grey;
+    padding: 1rem;
+    margin: 1rem 0;
+    font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+    line-height: 1.6;
+    font-family: "Open Sans", sans-serif;
+  }
+  /* Bouton rendez-vous mobile */
+  .rdv {
+    display: block;
+    margin: 1.5rem auto;
+    background-color: #ff0101;
+    color: white;
+    font-size: clamp(0.7rem, 3vw, 0.9rem);
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    max-width: 90%;
+    text-align: center;
+  }
+  /* Quand souris sur bouton mobile */
+  .rdv:hover {
+    background-color: #9d1111;
+    transform: scale(1.05);
+  }
+  /* Images partenaires mobile */
+  .imgpart, .imgpart2, .imgpart3 {
+    display: block;
+    margin: 2rem auto;
+    max-height: 400px;
+    width: calc(100% - 2rem);
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+    clip-path: none;
+    transition: 0.3s;
+  }
+
+  .imgpart:hover, .imgpart2:hover, .imgpart3:hover {
+    transform: scale(1.02);
+  }
+
+  /* Titres h8 et h9 mobile */
+  .h8, .h9 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 3rem 1rem 2rem 1rem;
+    font-size: clamp(1.2rem, 5vw, 1.8rem);
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+
+  /* Lignes rouges 2 et 3 mobile */
+  .ligne2, .ligne3 {
+    flex: 1;
+    height: 3px;
+    background-color: #ff0101;
+  }
+  /* Bandeau rouge mobile */
+  .bandeau_rouge {
+    margin-top: 40px; /* je laisse un peut de marge sinon le bandeau et collé à l'image du haut */ /* espace en haut */
+    background-color: #a00209; /* couleur du truc*/ /* rouge foncé */
+    width: 100%; /* dit au navigateur que ca prend 100% de largeure donc toute la largeur en gros */ /* prend toute la largeur */
+    height: 300px; /* hauteur en pixels*/ /* hauteur de 300 */
+    margin-left: calc(
+      -50vw + 50%
+    ); /*→ Annule le décalage causé par les marges du body */ /* dépasse à gauche */
+    width: 100vw; /* largeur de l'écran */
+  }
+  /* Télécharge la police mobile */
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+  /* impotation d'une police simplement , la open de canva*/
+  /* Texte "Devenir partenaire" mobile */
+  .dvnpart {
+    font-size: 30px; /* texte moyen */
+    padding-top: 1px; /* pour fair baisser le texte car margin top fair descendre le bandeau jsp c'est pas compris */ /* espace en haut interne */
+    color: rgb(
+      255,
+      255,
+      255
+    ); /*couleur du texte dans la ballise p*/ /* blanc */
+    font-weight: bold; /*pour le mettre en gras*/ /* gras */
+
+    text-align: center; /*pour mettre le texte automatiquement au millieu, s'adapte aux navigateurs il me semble*/ /* met au milieu */
+  }
+  /* Texte commentaire mobile */
+  .commentaire {
+    text-align: center; /* met au milieu */
+    color: white; /* blanc */
+  }
+  /* Tous les éléments mobile */
+  * {
+    /* tout les éléments de la page */
+    font-family: "Open Sans", sans-serif; /* police Open Sans partout */
+  }
+  /* Bouton "Nous contacter" mobile */
+  .btnnc {
+    display: block; /* affiche en bloc */
+    margin: auto; /* centre */
+    color: #a00209; /* rouge foncé */
+    background-color: white; /* fond blanc */
+    border: none; /* pas de bordure */
+    cursor: pointer; /* curseur main */
+    border-radius: 15px; /* coins arrondis */
+    font-weight: bold; /* gras */
+    padding: 9px 40px; /* espace autour du texte */
+    margin-top: 70px; /* espace en haut */
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* type de police */
+    position: relative; /* peut bouger */
+    transition: 0.3s; /* animation douce */
+  }
+  /* Quand souris sur bouton mobile */
+  .btnnc:hover {
+    background-color: rgb(188, 188, 188); /* fond gris */
+    transform: scale(1.2); /* grandit un peu */
+  }
+  /* Bouton dans header mobile */
+  .bheader {
+    transform: scale(0.7); /* rétrécit */
+    font-size: 200%; /* texte gros */
+    background: none; /* pas de fond */
+    border: none; /* pas de bordure */
+    color: white; /* blanc */
+  }
+  /* Bouton connexion mobile */
+  #connexion {
+    color: white; /* blanc */
+    display: grid; /* grille */
+    grid-template-rows: 1fr 1fr; /* 2 lignes égales */
+    background: none; /* pas de fond */
+    border: none; /* pas de bordure */
+    position: relative; /* peut bouger */
+  }
+  /* Div dans connexion mobile */
+  #connexion div {
+    display: flex; /* met en ligne */
+    align-items: center; /* centre verticalement */
+    align-content: space-between; /* espace entre */
+  }
+  /* Bouton s'inscrire mobile */
+  #bs {
+    background-color: #ff0101; /* fond rouge */
+    color: white; /* blanc */
+    border-radius: 50px; /* très arrondi */
+    transform: scale(0.7); /* rétrécit */
+    font-size: 200%; /* texte gros */
+  }
+  /* Texte dans connexion mobile */
+  #connexion div p {
+    margin-left: 25%; /* espace à gauche */
+  }
+  /* Bouton se connecter mobile */
+  #bsc {
+    text-decoration-line: underline; /* souligné */
+    text-decoration-color: #ff0101; /* trait rouge */
+    background: none; /* pas de fond */
+    border: none; /* pas de bordure */
+    color: #ff0101; /* rouge */
+    transform: scale(0.5); /* rétrécit */
+    font-size: 200%; /* texte gros */
+  }
+  /* Pied de page mobile */
+  footer {
+    position: relative; /* peut bouger */
+    display: grid; /* grille */
+    grid-template-columns: 1fr 1fr 1fr; /* 3 colonnes égales */
+    background-color: rgba(0, 0, 0, 0.781); /* fond noir transparent */
+    color: white; /* blanc */
+    height: 18em; /* hauteur de 18 */
+  }
+  /* Texte nom dans footer mobile */
+  #text-nom {
+    margin-left: 50px; /* espace à gauche */
+  }
+  /* Boutons de page dans footer mobile */
+  #bouton-page {
+    display: grid; /* grille */
+    grid-template-columns: 1fr; /* 1 colonne */
+    grid-template-rows: 1fr 1fr 1fr; /* 3 lignes égales */
+    margin-left: 50px; /* espace à gauche */
+  }
+  /* Boutons dans bouton-page mobile */
+  #bouton-page button {
+    color: white; /* blanc */
+    background-color: rgba(0, 0, 0, 0); /* transparent */
+    border: none; /* pas de bordure */
+    background-size: 10px; /* taille du fond */
+  }
+  /* Contact dans footer mobile */
+  #contact {
+    display: grid; /* grille */
+    grid-template-columns: 1fr; /* 1 colonne */
+    grid-template-rows: 1fr 1fr 1fr; /* 3 lignes égales */
+    text-align: right; /* texte à droite */
+    margin-right: 50px; /* espace à droite */
+  }
+  /* Réseaux sociaux dans footer mobile */
+  #reseaux-sociaux {
+    grid-column: 1/-1; /* prend toutes les colonnes */
+    display: inline-block; /* affiche en ligne */
+    transform: scale(0.13); /* rétrécit beaucoup */
+    transform-origin: left; /* rétrécit depuis la gauche */
+    display: flex; /* met en ligne */
+    position: relative; /* peut bouger */
+    bottom: 13em; /* monte vers le haut */
+    margin-left: 50px; /* espace à gauche */
+  }
+  /* Mentions légales dans footer mobile */
+  #mention-legal {
+    color: white; /* blanc */
+    grid-column: 1/-1; /* prend toutes les colonnes */
+    position: relative; /* peut bouger */
+    bottom: -2em; /* descend vers le bas */
+  }
+  /* Texte dans mentions légales mobile */
+  #mention-legal p {
+    color: white; /* blanc */
+    float: left; /* flotte à gauche */
+    margin-left: 50px; /* espace à gauche */
+  }
+  /* Div dans mentions légales mobile */
+  #mention-legal div {
+    color: white; /* blanc */
+    float: right; /* flotte à droite */
+    margin-right: 50px; /* espace à droite */
+    bottom: -2em; /* descend vers le bas */
+  }
+  /* Fin du responsive mobile */
+}
